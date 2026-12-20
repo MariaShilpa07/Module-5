@@ -29,7 +29,9 @@ s.show()
 ```
 
 ## Output
-<img width="367" height="95" alt="image" src="https://github.com/user-attachments/assets/be63868d-d443-43b2-b2dd-47c7a328aa48" />
+Enter the student's name: Maria Shilpa L
+This is non-parameterized constructor
+Welcome, Maria Shilpa L
 
 
 ## Result
