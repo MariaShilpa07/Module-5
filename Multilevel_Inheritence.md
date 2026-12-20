@@ -75,5 +75,6 @@ print("Location:", person.getLocation())
 
 ## Sample Output
 <img width="332" height="217" alt="image" src="https://github.com/user-attachments/assets/c04da960-354b-4766-8238-db1f88ea66f6" />
+
 ## Result
 Program has been executed successfully
